@@ -14,6 +14,16 @@ Upload a CSV, text or JSON file and QueuePilot queues a job, processes it in the
 
 ---
 
+## Highlights
+
+- **Failure is a first-class feature.** Automatic retries with backoff (5 s, then 20 s), a real SQS dead-letter queue after 3 attempts, and recovery by corrected retry or bulk redrive.
+- **Safe by construction.** Idempotent job submission, a 5 MB upload limit enforced by S3 itself, stale and duplicate message protection.
+- **Observable.** Structured CloudWatch logs per job, custom metrics, a dashboard and 4 alarms.
+- **Infrastructure as code.** The whole stack deploys with AWS SAM; a teardown script removes it.
+- **Tested.** Unit tests (Vitest, aws-sdk-client-mock) plus a live end-to-end suite that runs against a deployed stack.
+
+---
+
 ## Contents
 
 1. [Features](#features)
