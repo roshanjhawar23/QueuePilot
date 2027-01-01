@@ -21,7 +21,7 @@
     "@queuepilot/shared": "0.1.0"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.165",
+    "@types/aws-lambda": "^8.10.166",
     "aws-sdk-client-mock": "^4.1.0",
     "esbuild": "^0.28.2",
     "vitest": "^5.1.2",
